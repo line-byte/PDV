@@ -4,7 +4,7 @@ Trabalho prático de Programação Imperativa e Funcional (PIF) – CESAR School
 
 ## Conteúdo
 - `pdv_mercadinho.c` – código-fonte (arquivo único)
-- `relatorio.pdf` – relatório (integrantes, como usar, decisões e dificuldades)
+- `relatorio` – relatório (como usar, decisões e dificuldades)
 - `roteiro_testes.md` – roteiro com 12 casos de teste (inclui casos de erro)
 - `testes/` – entradas prontas para reproduzir os testes
 
